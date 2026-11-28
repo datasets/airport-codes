@@ -8,7 +8,9 @@ import requests
 archive = "archive/data.csv"
 datapackage = "datapackage.json"
 type_counts = "data/type-counts.csv"
-source = "https://ourairports.com/data/airports.csv"
+# OurAirports' own daily copy on GitHub Pages; same files as ourairports.com/data,
+# whose TLS certificate lapsed on 2026-11-06 and broke the nightly run.
+source = "https://davidmegginson.github.io/ourairports-data/airports.csv"
 
 
 def download():

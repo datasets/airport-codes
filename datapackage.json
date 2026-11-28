@@ -151,8 +151,8 @@
   "sources": [
     {
       "name": "OurAirports",
-      "path": "https://ourairports.com/data/airports.csv",
-      "title": "OurAirports airports.csv"
+      "path": "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "title": "OurAirports airports.csv (OurAirports' daily GitHub copy of ourairports.com/data)"
     }
   ],
   "title": "Airport Codes",

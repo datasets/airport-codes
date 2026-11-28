@@ -39,14 +39,15 @@ Columns of `data/airport-codes.csv`:
 
 ## Data sources
 
-* [OurAirports][oa] ([airports.csv][oacsv]): the list of airports, with all columns. OurAirports says it compiles its data from many sources, listed on its [About page][oaabout]. Licence: public domain, as stated by OurAirports (see [License](#license)).
+* [OurAirports][oa] ([airports.csv][oacsv]): the list of airports, with all columns, read from OurAirports' own daily copy on GitHub ([ourairports-data][oagh]), which holds the same files as its [data page][oa]. OurAirports says it compiles its data from many sources, listed on its [About page][oaabout]. Licence: public domain, as stated by OurAirports (see [License](#license)).
 
 Changes made to the source data: the file `airports.csv` is downloaded; `latitude_deg` and `longitude_deg` are combined into one `coordinates` column; the columns `id`, `scheduled_service`, `home_link`, `wikipedia_link` and `keywords` are removed. No rows are changed, added or removed.
 
 Not endorsed by, or affiliated with, OurAirports.
 
 [oa]: https://ourairports.com/data/
-[oacsv]: https://ourairports.com/data/airports.csv
+[oacsv]: https://davidmegginson.github.io/ourairports-data/airports.csv
+[oagh]: https://github.com/davidmegginson/ourairports-data
 [oaabout]: https://ourairports.com/about.html
 
 ## Preparation

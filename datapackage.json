@@ -175,15 +175,15 @@
             },
             "staticData": [
               {
-                "count": 42794,
+                "count": 42802,
                 "type": "Small Airport"
               },
               {
-                "count": 23313,
+                "count": 23321,
                 "type": "Heliport"
               },
               {
-                "count": 13712,
+                "count": 13733,
                 "type": "Closed"
               },
               {
@@ -191,7 +191,7 @@
                 "type": "Medium Airport"
               },
               {
-                "count": 1275,
+                "count": 1277,
                 "type": "Seaplane Base"
               },
               {

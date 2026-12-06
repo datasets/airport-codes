@@ -1,5 +1,9 @@
 {
-  "upkeep": {"mode": "living", "refresh": "daily", "workflow": ".github/workflows/actions.yml"},
+  "upkeep": {
+    "mode": "living",
+    "refresh": "daily",
+    "workflow": ".github/workflows/actions.yml"
+  },
   "collection": "reference-data",
   "description": "Airports, heliports and other aviation facilities worldwide, with IATA, ICAO and other codes, type, location and coordinates, from OurAirports. Includes closed facilities.",
   "has_extended_version": true,

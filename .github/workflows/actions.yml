@@ -18,6 +18,7 @@ jobs:
             python-version: "3.12"
         - name: Run
           run: make
+        - uses: datasets/datapressr/.github/actions/data-gate@main
         - name: Commit and Push
           run: |
             git config --global user.name "GitHub Action"

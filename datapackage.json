@@ -5,7 +5,7 @@
     "workflow": ".github/workflows/actions.yml"
   },
   "collection": "reference-data",
-  "description": "Airports, heliports and other aviation facilities worldwide, with IATA, ICAO and other codes, type, location and coordinates, from OurAirports. Includes closed facilities.",
+  "description": "About 73,000 airports, airfields and heliports are open around the world, a third of them in the US, but only about 9,000 have the three-letter IATA code you see on a baggage tag. For each facility: IATA, ICAO and other codes, type, location and coordinates, from OurAirports, including closed ones.",
   "has_extended_version": true,
   "has_solutions": [
     "global-country-region-reference-data",
@@ -164,7 +164,7 @@
   "version": "0.2.0",
   "views": [
     {
-      "description": "Facilities by type, including closed ones. The bars use the counts in type-counts.csv, which the update script refreshes together with the data.",
+      "description": "Facilities in OurAirports by type, including closed ones.",
       "name": "airports-by-type",
       "resources": [
         "airport-codes"
@@ -174,7 +174,7 @@
         "marginLeft": 130,
         "marks": [
           {
-            "fill": "#3b82f6",
+            "fill": "#111827",
             "sort": {
               "y": "-x"
             },
@@ -216,14 +216,14 @@
         ],
         "x": {
           "grid": true,
-          "label": "Number of Airports"
+          "label": "Facilities"
         },
         "y": {
           "label": null
         }
       },
       "specType": "plot",
-      "title": "World Airports by Type"
+      "title": "Only about 1,200 of the world's airfields are large airports"
     }
   ]
 }

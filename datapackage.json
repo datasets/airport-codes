@@ -5,7 +5,7 @@
     "workflow": ".github/workflows/actions.yml"
   },
   "collection": "reference-data",
-  "description": "About 73,000 airports, airfields and heliports are open around the world, a third of them in the US, but only about 9,000 have the three-letter IATA code you see on a baggage tag. For each facility: IATA, ICAO and other codes, type, location and coordinates, from OurAirports, including closed ones.",
+  "description": "Texas has more airports, airfields and heliports than Canada. About 73,000 airports, airfields and heliports are open around the world, a third of them in the US, but only about 9,000 have the three-letter IATA code you see on a baggage tag. For each facility: IATA, ICAO and other codes, type, location and coordinates, from OurAirports, including closed ones.",
   "has_extended_version": true,
   "has_solutions": [
     "global-country-region-reference-data",

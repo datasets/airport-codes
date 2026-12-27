@@ -2,7 +2,7 @@
 
 # Airport Codes
 
-Airports, airfields, heliports and other aviation facilities from around the world, with their [IATA](https://en.wikipedia.org/wiki/IATA_airport_code) codes (three letters, used in passenger reservation, ticketing and baggage handling), [ICAO](https://en.wikipedia.org/wiki/ICAO_airport_code) codes (four letters, used by air traffic control) and other identifiers, plus type, location and coordinates. The data comes from OurAirports.
+Texas has more airports, airfields and heliports than Canada. Aviation facilities around the world, with their [IATA](https://en.wikipedia.org/wiki/IATA_airport_code) codes (three letters, used in passenger reservation, ticketing and baggage handling), [ICAO](https://en.wikipedia.org/wiki/ICAO_airport_code) codes (four letters, used by air traffic control) and other identifiers, plus type, location and coordinates. The data comes from OurAirports.
 
 Column definitions and types are in `datapackage.json`.
 

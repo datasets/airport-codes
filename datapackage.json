@@ -164,6 +164,142 @@
   "version": "0.2.0",
   "views": [
     {
+      "description": "Open airports and airstrips in the OurAirports list, ten leading countries, of 48,000 worldwide. Heliports, seaplane bases and closed fields are left out.",
+      "name": "airports-by-country",
+      "resources": [
+        "airports"
+      ],
+      "specType": "plot",
+      "title": "One in three of the world's airports and airstrips is in the United States",
+      "spec": {
+        "height": 340,
+        "marginLeft": 100,
+        "marginRight": 50,
+        "x": {
+          "axis": null,
+          "label": null
+        },
+        "y": {
+          "label": null
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "sort": {
+              "y": "-x"
+            },
+            "fill": "#111827",
+            "staticData": [
+              {
+                "country": "United States",
+                "airports": 16134
+              },
+              {
+                "country": "Brazil",
+                "airports": 5760
+              },
+              {
+                "country": "Australia",
+                "airports": 2279
+              },
+              {
+                "country": "Mexico",
+                "airports": 1578
+              },
+              {
+                "country": "Canada",
+                "airports": 1510
+              },
+              {
+                "country": "France",
+                "airports": 1189
+              },
+              {
+                "country": "Britain",
+                "airports": 1050
+              },
+              {
+                "country": "Russia",
+                "airports": 948
+              },
+              {
+                "country": "Germany",
+                "airports": 841
+              },
+              {
+                "country": "Argentina",
+                "airports": 815
+              }
+            ],
+            "x": "airports",
+            "y": "country",
+            "tip": true
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "country": "United States",
+                "airports": 16134,
+                "label": "16,134"
+              },
+              {
+                "country": "Brazil",
+                "airports": 5760,
+                "label": "5,760"
+              },
+              {
+                "country": "Australia",
+                "airports": 2279,
+                "label": "2,279"
+              },
+              {
+                "country": "Mexico",
+                "airports": 1578,
+                "label": "1,578"
+              },
+              {
+                "country": "Canada",
+                "airports": 1510,
+                "label": "1,510"
+              },
+              {
+                "country": "France",
+                "airports": 1189,
+                "label": "1,189"
+              },
+              {
+                "country": "Britain",
+                "airports": 1050,
+                "label": "1,050"
+              },
+              {
+                "country": "Russia",
+                "airports": 948,
+                "label": "948"
+              },
+              {
+                "country": "Germany",
+                "airports": 841,
+                "label": "841"
+              },
+              {
+                "country": "Argentina",
+                "airports": 815,
+                "label": "815"
+              }
+            ],
+            "x": "airports",
+            "y": "country",
+            "text": "label",
+            "textAnchor": "start",
+            "dx": 5,
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    {
       "description": "Facilities in OurAirports by type, including closed ones.",
       "name": "airports-by-type",
       "resources": [

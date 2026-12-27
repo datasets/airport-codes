@@ -194,44 +194,32 @@
             "fill": "#111827",
             "staticData": [
               {
-                "country": "United States",
-                "airports": 16134
+                "count": 42787,
+                "type": "Small Airport"
               },
               {
-                "country": "Brazil",
-                "airports": 5760
+                "count": 23396,
+                "type": "Heliport"
               },
               {
-                "country": "Australia",
-                "airports": 2279
+                "count": 13798,
+                "type": "Closed"
               },
               {
-                "country": "Mexico",
-                "airports": 1578
+                "count": 4116,
+                "type": "Medium Airport"
               },
               {
-                "country": "Canada",
-                "airports": 1510
+                "count": 1281,
+                "type": "Seaplane Base"
               },
               {
-                "country": "France",
-                "airports": 1189
+                "count": 1171,
+                "type": "Large Airport"
               },
               {
-                "country": "Britain",
-                "airports": 1050
-              },
-              {
-                "country": "Russia",
-                "airports": 948
-              },
-              {
-                "country": "Germany",
-                "airports": 841
-              },
-              {
-                "country": "Argentina",
-                "airports": 815
+                "count": 62,
+                "type": "Balloonport"
               }
             ],
             "x": "airports",
@@ -242,54 +230,32 @@
             "type": "text",
             "staticData": [
               {
-                "country": "United States",
-                "airports": 16134,
-                "label": "16,134"
+                "count": 42787,
+                "type": "Small Airport"
               },
               {
-                "country": "Brazil",
-                "airports": 5760,
-                "label": "5,760"
+                "count": 23396,
+                "type": "Heliport"
               },
               {
-                "country": "Australia",
-                "airports": 2279,
-                "label": "2,279"
+                "count": 13798,
+                "type": "Closed"
               },
               {
-                "country": "Mexico",
-                "airports": 1578,
-                "label": "1,578"
+                "count": 4116,
+                "type": "Medium Airport"
               },
               {
-                "country": "Canada",
-                "airports": 1510,
-                "label": "1,510"
+                "count": 1281,
+                "type": "Seaplane Base"
               },
               {
-                "country": "France",
-                "airports": 1189,
-                "label": "1,189"
+                "count": 1171,
+                "type": "Large Airport"
               },
               {
-                "country": "Britain",
-                "airports": 1050,
-                "label": "1,050"
-              },
-              {
-                "country": "Russia",
-                "airports": 948,
-                "label": "948"
-              },
-              {
-                "country": "Germany",
-                "airports": 841,
-                "label": "841"
-              },
-              {
-                "country": "Argentina",
-                "airports": 815,
-                "label": "815"
+                "count": 62,
+                "type": "Balloonport"
               }
             ],
             "x": "airports",

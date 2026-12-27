@@ -72,6 +72,29 @@ def count_types():
     ]
 
 
+# Names for the countries the airports-by-country chart may show; others show their code
+COUNTRY_NAMES = {
+    "US": "United States", "BR": "Brazil", "AU": "Australia", "MX": "Mexico",
+    "CA": "Canada", "FR": "France", "GB": "Britain", "RU": "Russia",
+    "DE": "Germany", "AR": "Argentina", "CO": "Colombia", "IT": "Italy",
+    "PG": "Papua New Guinea", "ID": "Indonesia", "ZA": "South Africa",
+    "CN": "China", "IN": "India", "PH": "Philippines", "KR": "South Korea",
+    "JP": "Japan",
+}
+
+
+def count_countries(top=10):
+    """Open small, medium and large airports in each of the ten leading countries."""
+    with open("data/airport-codes.csv", "r", encoding="utf-8", newline="") as f:
+        counts = collections.Counter(
+            row["iso_country"] for row in csv.DictReader(f) if row["type"].endswith("_airport")
+        )
+    return [
+        {"country": COUNTRY_NAMES.get(c, c), "airports": n, "label": "{:,}".format(n)}
+        for c, n in counts.most_common(top)
+    ]
+
+
 def write_type_counts(rows):
     with open(type_counts, "w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=["type", "count"], lineterminator="\n")
@@ -79,14 +102,16 @@ def write_type_counts(rows):
         writer.writerows(rows)
 
 
-def update_chart(rows):
-    """Put the same counts into the chart view in datapackage.json."""
+def update_chart(rows_by_view):
+    """Put each chart's own counts into its view in datapackage.json."""
     with open(datapackage, "r", encoding="utf-8", newline="") as f:
         package = json.load(f)
     for view in package["views"]:
+        if view["name"] not in rows_by_view:
+            continue
         for mark in view["spec"]["marks"]:
             if "staticData" in mark:
-                mark["staticData"] = rows
+                mark["staticData"] = rows_by_view[view["name"]]
     with open(datapackage, "w", encoding="utf-8", newline="") as f:
         f.write(json.dumps(package, indent=2, ensure_ascii=False) + "\n")
 
@@ -99,4 +124,4 @@ if __name__ == "__main__":
     process()
     rows = count_types()
     write_type_counts(rows)
-    update_chart(rows)
+    update_chart({"airports-by-type": rows, "airports-by-country": count_countries()})

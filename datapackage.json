@@ -174,13 +174,16 @@
       "spec": {
         "height": 340,
         "marginLeft": 100,
-        "marginRight": 50,
         "x": {
-          "axis": null,
-          "label": null
+          "label": null,
+          "domain": [
+            0,
+            20000
+          ]
         },
         "y": {
-          "label": null
+          "label": null,
+          "grid": false
         },
         "marks": [
           {

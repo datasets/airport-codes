@@ -200,8 +200,8 @@
               },
               {
                 "country": "Brazil",
-                "airports": 5760,
-                "label": "5,760"
+                "airports": 5762,
+                "label": "5,762"
               },
               {
                 "country": "Australia",
@@ -258,8 +258,8 @@
               },
               {
                 "country": "Brazil",
-                "airports": 5760,
-                "label": "5,760"
+                "airports": 5762,
+                "label": "5,762"
               },
               {
                 "country": "Australia",
@@ -329,7 +329,7 @@
             },
             "staticData": [
               {
-                "count": 42790,
+                "count": 42792,
                 "type": "Small Airport"
               },
               {
@@ -337,11 +337,11 @@
                 "type": "Heliport"
               },
               {
-                "count": 13798,
+                "count": 13799,
                 "type": "Closed"
               },
               {
-                "count": 4116,
+                "count": 4115,
                 "type": "Medium Airport"
               },
               {
@@ -349,7 +349,7 @@
                 "type": "Seaplane Base"
               },
               {
-                "count": 1171,
+                "count": 1172,
                 "type": "Large Airport"
               },
               {

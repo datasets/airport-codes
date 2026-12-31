@@ -195,13 +195,13 @@
             "staticData": [
               {
                 "country": "United States",
-                "airports": 16134,
-                "label": "16,134"
+                "airports": 16133,
+                "label": "16,133"
               },
               {
                 "country": "Brazil",
-                "airports": 5762,
-                "label": "5,762"
+                "airports": 5774,
+                "label": "5,774"
               },
               {
                 "country": "Australia",
@@ -253,13 +253,13 @@
             "staticData": [
               {
                 "country": "United States",
-                "airports": 16134,
-                "label": "16,134"
+                "airports": 16133,
+                "label": "16,133"
               },
               {
                 "country": "Brazil",
-                "airports": 5762,
-                "label": "5,762"
+                "airports": 5774,
+                "label": "5,774"
               },
               {
                 "country": "Australia",
@@ -329,11 +329,11 @@
             },
             "staticData": [
               {
-                "count": 42797,
+                "count": 42809,
                 "type": "Small Airport"
               },
               {
-                "count": 23396,
+                "count": 23398,
                 "type": "Heliport"
               },
               {
@@ -341,7 +341,7 @@
                 "type": "Closed"
               },
               {
-                "count": 4116,
+                "count": 4117,
                 "type": "Medium Airport"
               },
               {

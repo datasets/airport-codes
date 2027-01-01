@@ -5,7 +5,7 @@
     "workflow": ".github/workflows/actions.yml"
   },
   "collection": "reference-data",
-  "description": "Texas has more airports, airfields and heliports than Canada. About 73,000 airports, airfields and heliports are open around the world, a third of them in the US, but only about 9,000 have the three-letter IATA code you see on a baggage tag. For each facility: IATA, ICAO and other codes, type, location and coordinates, from OurAirports, including closed ones.",
+  "description": "IATA and ICAO codes for the world's airports, as CSV: London Heathrow is LHR and EGLL, New York JFK is JFK and KJFK. About 73,000 airports, airfields and heliports are open, but only about 9,000 have the three-letter code on your baggage tag. With type, location and coordinates, from OurAirports.",
   "has_extended_version": true,
   "has_solutions": [
     "global-country-region-reference-data",
@@ -160,7 +160,7 @@
       "title": "OurAirports airports.csv (OurAirports' daily GitHub copy of ourairports.com/data)"
     }
   ],
-  "title": "Airport Codes",
+  "title": "Airport codes list: IATA and ICAO codes worldwide",
   "version": "0.2.0",
   "views": [
     {

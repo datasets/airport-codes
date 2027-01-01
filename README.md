@@ -2,7 +2,7 @@
 
 # Airport Codes
 
-Texas has more airports, airfields and heliports than Canada. Aviation facilities around the world, with their [IATA](https://en.wikipedia.org/wiki/IATA_airport_code) codes (three letters, used in passenger reservation, ticketing and baggage handling), [ICAO](https://en.wikipedia.org/wiki/ICAO_airport_code) codes (four letters, used by air traffic control) and other identifiers, plus type, location and coordinates. The data comes from OurAirports.
+Airports have two main codes. The [IATA](https://en.wikipedia.org/wiki/IATA_airport_code) code has three letters and is the one on your ticket and baggage tag; the [ICAO](https://en.wikipedia.org/wiki/ICAO_airport_code) code has four and is used by air traffic control. London Heathrow is LHR and EGLL, New York JFK is JFK and KJFK. This list has about 73,000 open airports, airfields and heliports around the world, plus closed ones, with whichever codes each has, its type, location and coordinates, from OurAirports. Most small ones have neither code. Texas has more of them than Canada.
 
 Column definitions and types are in `datapackage.json`.
 

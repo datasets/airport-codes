@@ -195,8 +195,8 @@
             "staticData": [
               {
                 "country": "United States",
-                "airports": 16133,
-                "label": "16,133"
+                "airports": 16135,
+                "label": "16,135"
               },
               {
                 "country": "Brazil",
@@ -253,8 +253,8 @@
             "staticData": [
               {
                 "country": "United States",
-                "airports": 16133,
-                "label": "16,133"
+                "airports": 16135,
+                "label": "16,135"
               },
               {
                 "country": "Brazil",
@@ -329,15 +329,15 @@
             },
             "staticData": [
               {
-                "count": 42809,
+                "count": 42813,
                 "type": "Small Airport"
               },
               {
-                "count": 23398,
+                "count": 23422,
                 "type": "Heliport"
               },
               {
-                "count": 13799,
+                "count": 13802,
                 "type": "Closed"
               },
               {

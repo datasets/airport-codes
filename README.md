@@ -6,6 +6,10 @@ Texas has more airports, airfields and heliports than Canada. Aviation facilitie
 
 Column definitions and types are in `datapackage.json`.
 
+## Stories from this data
+
+- [How many passengers fly a year? Ten times as many as in 1973](https://datahub.io/blog/fifty-years-of-commercial-flight): Airlines carried 402 million passengers in 1973, 4.27 billion in 2023 and, on a separate count, nearly five billion in 2025. US domestic tickets cost less in real terms than in 1995.
+
 ## Data
 
 * `data/airport-codes.csv` has one row per facility.
